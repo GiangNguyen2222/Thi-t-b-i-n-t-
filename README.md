@@ -1,5 +1,5 @@
-Nộp báo cáo đồ án và sơ đồ UML, file CSDL 
-Tên đề tài: Thiết bị điện tử
+Nộp báo cáo đồ án và sơ đồ UML, file CSDL.
+Tên đề tài: Thiết bị điện tử.
 Nhóm thực hiện: 
 	- Chế Hoài Bảo - MSSV: C1240120
 	- Nguyễn Trường Giang - MSSV: C1240125
